@@ -1,0 +1,17 @@
+[component]
+name = "SigmaOS-packages"
+tier = 1
+stability = "scaffold"
+language = "rust"
+license = "GPL-3.0-or-later"
+description = "SigmaOS package manager frontend — repo sync, solver-driven install/remove/upgrade transactions, backend delegation (dpkg/pacman), journal"
+upstream = []
+
+[contract]
+provides = ["sigmaos-packages"]
+depends_on = ["SigmaOS-system"]
+
+[maturity]
+status = "Scaffold"
+test_evidence = "Compiles and passes AAA unit tests"
+next_milestone = "Hardware and runtime integration"
