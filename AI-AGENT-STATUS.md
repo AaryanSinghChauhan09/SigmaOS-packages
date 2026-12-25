@@ -7,19 +7,19 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-packages
-- **Description:** SigmaOS package manager frontend — repo sync, solver-driven install/remove/upgrade transactions, backend delegation (dpkg/pacman/apt), hold/autoremove, journal
-- **Implementation:** Rust — 7 source file(s), ~1983 LOC
+- **Description:** Package manager frontend — repo sync, solver-driven install/remove/upgrade transactions, backend delegation (dpkg/pacman/apt), hold/autoremove, journal
+- **Implementation:** Rust — 7 source file(s), ~1983 LOC + 1 shell script(s), ~76 LOC
 - **Language:** rust · **Maturity:** Beta
 - **Tests:** `tests/` present · **CI workflows:** 2
-- **Last commit:** chore: scaffold SigmaOS-packages component (2026-12-25)
-- **Working tree:** 14 uncommitted change(s)
+- **Last commit:** docs: sync description with registry; add wiki/Home.md (2026-12-25)
+- **Working tree:** clean
 
 ## Connection status
 
 - **Origin:** https://github.com/AaryanSinghChauhan09/SigmaOS-packages.git
 - **Unpushed commits:** 0
 - **Registry:** declared in COMPONENTS.toml
-- **Interconnect:** **MISSING** `tools-sigmaos.sh`
+- **Interconnect:** `tools-sigmaos.sh` present
 - **Provides:** sigmaos-packages
 - **Depends on:** SigmaOS-system
 
