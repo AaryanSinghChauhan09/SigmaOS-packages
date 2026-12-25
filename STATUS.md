@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** Package manager frontend — repo sync, solver transactions, backend delegation, journal
+- **Description:** Package manager frontend — repo sync, solver-driven install/remove/upgrade transactions, backend delegation (dpkg/pacman/apt), hold/autoremove, journal
 - **Working State:** **Implemented — engine + CLI complete**
 - **Declared Maturity:** `Beta`
 - **Test Evidence:** 20 tests (17 lib + 3 integration): repo JSON roundtrip/sync via file:// mirror, best-candidate version pick, install planning with dep ordering, satisfied-install no-op, remove+autoremove via PackageDb, autoremove auto-flag semantics, txn render/JSON, held-package upgrade skip, dry-run execute updating repo state; fmt/clippy clean; e2e verified: sync/search/info/install/remove/list/backends against fixture repo.json

@@ -7,7 +7,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-packages
-- **Description:** SigmaOS package manager frontend — repo sync, solver-driven install/remove/upgrade transactions, backend delegation (dpkg/pacman), journal
+- **Description:** SigmaOS package manager frontend — repo sync, solver-driven install/remove/upgrade transactions, backend delegation (dpkg/pacman/apt), hold/autoremove, journal
 - **Implementation:** Rust — 7 source file(s), ~1983 LOC
 - **Language:** rust · **Maturity:** Beta
 - **Tests:** `tests/` present · **CI workflows:** 2
