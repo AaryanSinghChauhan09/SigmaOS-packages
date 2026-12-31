@@ -25,12 +25,12 @@ Use this skill whenever modifying `SigmaOS-packages` code, tests, manifests, or 
 
 ## 2. Current Status
 
-- **Working State:** Not recorded
-- **Maturity:** Not recorded
-- **Test Evidence:** Not recorded
-- **Next Milestone:** Not recorded
-- **CI Workflows:** Not recorded
-- **Git State:** Not recorded
+- **Working State:** Implemented — transaction frontend complete (repo sync, solver plans, 4 backends, journal)
+- **Maturity:** Beta
+- **Test Evidence:** 20 tests green (17 lib + 3 integration); e2e sync/search/info/install/remove/list/backends verified on fixture repo.json
+- **Next Milestone:** Packages-index ingestion (apt Packages / pacman sync db → repo.json), payload download into spool, transaction rollback
+- **CI Workflows:** none yet
+- **Git State:** main; implemented locally, GitHub repo creation pending (rate limit)
 
 ## 3. Rules & Guidelines
 
@@ -70,7 +70,7 @@ Compare this component against open-source operating system equivalents. Never s
 | mmdebstrap (Debian) | Debian-compatible rootfs bootstrap, cross-arch QEMU staging | SigmaOS-mmdebstrap exists | Live package installation in isolated disposable environment | Verify live package installation in disposable environment |
 | debian-installer / d-i (Debian) | Preseed unattended install, UEFI+BIOS, LUKS2 encryption | SigmaOS-live-installer exists | Full debian-installer parity for preseed and partitioning | Add LUKS2, UEFI+BIOS, and full preseed support |
 | live-build (Debian) | Reproducible live ISO build with SOURCE_DATE_EPOCH | SigmaOS-ISO exists | Deterministic squashfs/xorriso output, snapshot.debian.org pinning | Enforce reproducible builds with pinned timestamps |
-| pacman/libalpm (Arch) | Package install/remove, dependency resolution | SigmaOS-packages exists | Deterministic dependency planning | Complete dependency solver |
+| pacman/libalpm (Arch) | Package install/remove, dependency resolution | SigmaOS-packages + SigmaOS-pkg-solver exist | Payload download + sync-db ingestion not yet wired | Import pacman sync db / apt Packages indices into repo.json; add payload fetch |
 | nix/nixpkgs | Declarative package manifests | Planned | No locked-input reproducible builds | Enforce locked inputs |
 
 ## 5. Verification Gate (before any commit)
