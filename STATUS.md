@@ -25,3 +25,16 @@
 - Payload download: fetch `.deb`/tarballs from mirror `Filename:`/URL fields into the spool before backend install.
 - Transaction rollback journal replay; `dpkg --audit`-style `check` command.
 - SIGMAOS_PKG_MIRRORS default distribution mirror + signature verification.
+
+<!-- sigmaos-whats-next:begin -->
+
+## What's next
+
+- **Declared maturity:** `Beta`
+- **Next milestone:** Packages-index ingestion, payload download, transaction rollback
+- **Test evidence:** 20 tests green; e2e sync/install/remove/list/backends verified on fixture repo
+- Declared next milestone: Packages-index ingestion, payload download, transaction rollback
+- Harden edge cases, extend differential tests against the reference behavior, and wire the component into the ISO image / dependent suites.
+- Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
+
+<!-- sigmaos-whats-next:end -->
