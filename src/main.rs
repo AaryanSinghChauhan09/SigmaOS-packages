@@ -1,3 +1,5 @@
+#![forbid(unsafe_code)]
+
 //! sigmaos-packages — SigmaOS package manager frontend.
 //!
 //! Commands: sync | install | remove | upgrade | autoremove | search |
