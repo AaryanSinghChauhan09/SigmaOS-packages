@@ -1,0 +1,1 @@
+**SigmaOS-packages** · [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-packages) · [Issues](https://github.com/AaryanSinghChauhan09/SigmaOS-packages/issues) · [SigmaOS Wiki](https://github.com/AaryanSinghChauhan09/SigmaOS/wiki)
