@@ -1,6 +1,7 @@
 ## SigmaOS-packages
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-packages — Development Plan
 - [Regression-matrix](Regression-matrix.md) — SigmaOS-SigmaOS-packages — Regression Matrix
 - [SIGMAOS-PACKAGES_Wiki](SIGMAOS-PACKAGES_Wiki.md) — SigmaOS-SigmaOS-packages Component Wiki
 
